@@ -1,0 +1,23 @@
+{
+    "adminID1234": {
+        "username": "admin",
+        "email": "admin@example.com",
+        "password": "$2y$10$9dezZzcBZ.tnlkmDTvADzek9PgTPwh\/v5chGSkFrGbpMnQoWi8upO",
+        "is_admin": true,
+        "id": "adminID1234"
+    },
+    "69523f6d9e227": {
+        "username": "feri",
+        "email": "feri01@gmail.com",
+        "password": "$2y$12$UF1OSDkPLyJTx\/eYG.S8DeX2DC5hueUHFq7EssZdtFM1\/QSrbXV6W",
+        "is_admin": false,
+        "id": "69523f6d9e227"
+    },
+    "695240dc5ebf4": {
+        "username": "sanyi",
+        "email": "sanyi01@gmail.com",
+        "password": "$2y$12$qHCoFdrN0KvTnfuULoMYkuKmlYi\/gbMc8uUX5or8QldLIF.qAFfz2",
+        "is_admin": false,
+        "id": "695240dc5ebf4"
+    }
+}

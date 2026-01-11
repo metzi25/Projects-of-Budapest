@@ -1,0 +1,162 @@
+:root {
+  --bg: #e9e9e9;
+  --panel: #ffffff;
+  --text: #111827;
+  --muted: #6b7280;
+  --border: #e5e7eb;
+  --accent: #129b00;
+  --accent2: #156f01;
+  --danger: #b00020;
+  --radius: 14px;
+}
+
+* { box-sizing: border-box; }
+
+html { background: var(--bg); }
+
+body {
+  margin: 0 auto;
+  max-width: 940px;
+  min-height: 100vh;
+  padding: 26px 18px 56px;
+  background: var(--panel);
+  color: var(--text);
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+  line-height: 1.55;
+  box-shadow: 0 6px 30px rgba(0,0,0,0.06);
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+  text-underline-offset: 3px;
+}
+
+a:hover { text-decoration: underline; }
+
+p { margin: 0.65rem 0; color: var(--text); }
+
+h1, h2, h3 {
+  line-height: 1.2;
+  margin: 1.35rem 0 0.7rem;
+}
+
+h1 { font-size: 1.9rem; }
+
+h2 {
+  font-size: 1.25rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+}
+
+h3 { font-size: 1.05rem; margin-top: 1.1rem; }
+
+b { font-weight: 650; }
+
+body > p:first-of-type {
+  margin-top: 0;
+  padding: 0.75rem 0.9rem;
+  background: #fbfbfc;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem 0.7rem;
+  align-items: center;
+}
+
+body > p:first-of-type a { font-weight: 650; }
+
+form { margin: 1rem 0 1.4rem; }
+
+form[novalidate] {
+  padding: 1rem 1rem 0.9rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: #fcfcfd;
+}
+
+form[method="get"] {
+  padding: 0.85rem 0.9rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: #fcfcfd;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  align-items: center;
+}
+
+label { font-weight: 650; }
+
+input, select, textarea {
+  width: 100%;
+  max-width: 560px;
+  font: inherit;
+  padding: 0.55rem 0.65rem;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: #fff;
+  color: var(--text);
+}
+
+textarea { resize: vertical; }
+
+button {
+  font: inherit;
+  padding: 0.55rem 0.85rem;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--accent);
+  color: #fff;
+  cursor: pointer;
+}
+
+button:hover { background: var(--accent2); }
+
+button:disabled { opacity: 0.6; cursor: not-allowed; }
+
+form > div { margin: 0.85rem 0; }
+
+form div > div {
+  margin-top: 0.25rem;
+  font-size: 0.9rem;
+  color: var(--danger);
+}
+
+li button {
+  padding: 0.25rem 0.45rem;
+  font-size: 0.8rem;
+  border-radius: 11px;
+}
+
+ul, ol {
+  margin: 0.6rem 0 1.2rem;
+  padding-left: 1.2rem;
+}
+
+li { margin: 0.35rem 0; }
+
+form[style*="display:inline"]{
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+
+/* Szavazok */
+form[action$="vote-add.php"] button {
+  background: var(--accent);
+}
+form[action$="vote-add.php"] button:hover {
+  background: var(--accent2);
+}
+
+/* Szavazat visszavonása */
+form[action$="vote-remove.php"] button {
+  background: #dc2626; 
+}
+form[action$="vote-remove.php"] button:hover {
+  background: #b91c1c;
+
+}
